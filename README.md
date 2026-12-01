@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4f8b,100:7f5af0&height=170&section=header&text=Nguy%E1%BB%85n%20Kh%E1%BA%AFc%20Danh&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Founder%20Thi%E1%BB%87pVi%E1%BB%87t%20%C2%B7%20.NET%20%26%20ERP%20Developer&descAlignY=58&descSize=17" alt="Nguyễn Khắc Danh" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4f8b,100:7f5af0&height=170&section=header&text=Nguy%E1%BB%85n%20Kh%E1%BA%AFc%20Danh&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Founder%20Thi%E1%BB%87pVi%E1%BB%87t%20%C2%B7%20.NET%20and%20ERP%20Developer&descAlignY=58&descSize=17" alt="Nguyễn Khắc Danh" width="100%" />
 </p>
 
 <p align="center">
@@ -76,12 +76,6 @@ I'm a passionate **.NET developer** and **ERP specialist** based in **Ho Chi Min
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NguyenKhacDanh&theme=radical" height="170" alt="GitHub stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NguyenKhacDanh&theme=radical" height="170" alt="Most commit language" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=NguyenKhacDanh&theme=radical&hide_border=true" alt="GitHub streak" />
-</p>
-<p align="center">
-  <img src="https://ghchart.rshah.org/ff4f8b/NguyenKhacDanh" alt="Contribution chart" width="100%" />
 </p>
 
 ---
