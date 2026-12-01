@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4f8b,100:7f5af0&height=170&section=header&text=Nguy%E1%BB%85n%20Kh%E1%BA%AFc%20Danh&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Founder%20Thi%E1%BB%87pVi%E1%BB%87t%20%C2%B7%20.NET%20and%20ERP%20Developer&descAlignY=58&descSize=17" alt="Nguyễn Khắc Danh" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4f8b,100:7f5af0&height=170&section=header&text=Nguy%E1%BB%85n%20Kh%E1%BA%AFc%20Danh&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Founder%20%26amp%3B%20CTO%20Thi%E1%BB%87pVi%E1%BB%87t%20%C2%B7%20Software%20Architect&descAlignY=58&descSize=17" alt="Nguyễn Khắc Danh" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF4F8B&center=true&vCenter=true&width=560&lines=.NET+Developer+%26+ERP+Specialist;Founder+of+Thi%E1%BB%87pVi%E1%BB%87t+%E2%80%94+thiepviet.vn;CRM+%C2%B7+HRM+%C2%B7+ERP+%C2%B7+AI+Agent;Open+source+for+the+community" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF4F8B&center=true&vCenter=true&width=560&lines=Founder+%26+CTO+of+Thi%E1%BB%87pVi%E1%BB%87t;Software+Architect+%C2%B7+.NET;CRM+%C2%B7+HRM+%C2%B7+ERP+%C2%B7+AI+Agent;Automation+%C2%B7+RPA+%C2%B7+Webhooks;Open+source+for+the+community" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -17,10 +17,10 @@
 
 ## 👨‍💻 About Me
 
-I'm a passionate **.NET developer** and **ERP specialist** based in **Ho Chi Minh City, Vietnam**, building **robust business applications** that solve real-world problems and scale with the business.
+I'm a **Software Architect** based in **Ho Chi Minh City, Vietnam**, building **robust business applications** that solve real-world problems and scale with the business.
 
-- 💌 **Founder of [ThiệpViệt](https://thiepviet.vn/nha-sang-lap)** — online invitations for Vietnamese weddings, birthdays and Tết ([thiepviet.vn](https://thiepviet.vn))
-- ⚙️ Working with **Microsoft Dynamics AX / D365 F&O** since 2021
+- 💌 **Founder & CTO of [ThiệpViệt](https://thiepviet.vn/nha-sang-lap)** — online invitations for Vietnamese weddings, birthdays and Tết ([thiepviet.vn](https://thiepviet.vn))
+- ⚡ Automating business workflows: **RPA bots, scheduled jobs, API & webhook integrations, email flows** and real-time dashboards
 - 💼 Delivering **CRM, HRM, ERP, education portals, warehouse systems, Zalo Mini Apps** and custom web solutions
 - 🤖 Building an **AI Chatbot & AI Agent** ecosystem that automates everyday work
 - 🌱 Sharing **open source** projects for the community
